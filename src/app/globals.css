@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-bg: #FAFAF9;
+  --color-primary-navy: #1E293B;
+  --color-accent-sage: #84A98C;
+  --color-accent-blue: #7DA2FF;
+  --color-highlight-beige: #F4EDE4;
+  --color-text-dark: #222222;
+  --color-text-muted: #6B7280;
+
+  --font-manrope: var(--font-manrope), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+
+  --radius-custom-lg: 16px;
+  --radius-custom-md: 12px;
+}
+
+@layer base {
+  * {
+    @apply border-slate-200/60;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-warm-bg);
+    color: var(--color-text-dark);
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-manrope);
+    font-weight: 700;
+  }
+}
+
+/* Custom utilities for premium aesthetics */
+.glassmorphism {
+  background: rgba(250, 250, 249, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(30, 41, 59, 0.05);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #1E293B 0%, #475569 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 20px -2px rgba(30, 41, 59, 0.03), 0 2px 8px -1px rgba(30, 41, 59, 0.02);
+}
+
+.card-shadow-hover {
+  box-shadow: 0 10px 30px -4px rgba(30, 41, 59, 0.06), 0 4px 12px -2px rgba(30, 41, 59, 0.04);
+}
